@@ -41,5 +41,5 @@ Entrega do Backlog com todas as user stories, MVP 1, MVP 2 e critérios de aceit
     - Mudar a parte da tabela "Nosso produto"
     - Diminuir o uso de adjetivos na visão do produto
     - **Fase de transição da Entrega da Unidade 3 ( retirar a fase de transição e colocar entregas incrementais? )**
-    - Detalhar o gerenciamento de riscos e critérios de replanejamento
+    - Detalhar o critérios de replanejamento
     - Explicar o por quê de trocar a metodologia de RAD pra OpenUP.
